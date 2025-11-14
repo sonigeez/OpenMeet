@@ -1,0 +1,40 @@
+name: openmeet_audio_recorder
+description: A macOS desktop application for recording system audio and microphone input
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI dependencies
+  cupertino_icons: ^1.0.6
+
+  # Audio playback (external packages allowed for playback only)
+  audioplayers: ^5.2.1
+
+  # File management
+  path_provider: ^2.1.1
+  path: ^1.8.3
+
+  # State management
+  provider: ^6.1.1
+
+  # File size formatting
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+
+# macOS specific configuration
+# The native audio recording will be implemented via platform channels
